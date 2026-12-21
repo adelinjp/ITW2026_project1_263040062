@@ -13,83 +13,122 @@
 <body>
   <!-- Menu navigasi -->
   <header>
-    <a>Adelin Aprilia J.P<span></span></a>
+    <div class="container menu">
+    <a class="logo" href="#home">Adelin Aprilia J.P<span>.</span></a>
 
     <nav>
+      <a href="#home">home</a> 
       <a href="#tentang">Tentang</a>
       <a href="#proyek">Proyek</a>
       <a href="#kontak">Kontak</a>
     </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- Perkenalan dan foto -->
-    <section>
-      <div>
-        <p>Halo, saya Adelin Aprilia J.P</p>
+
+    <!-- Perkenalan -->
+    <section id="home">
+      <div class="container hero">
+
+        <div class="hero-text">
+        <p class="sapaan">Halo, saya Adelin Aprilia J.P</p>
 
         <h1>Saya membuat hal digital yang berguna.</h1>
 
-        <p>
-          Saya adalah Mahasiswa Teknik Informatika di Universitas Pasundan.  Saya sedang belajar desain dan membuat website.
+        <p class="deskripsi">
+          Saya adalah Mahasiswa Teknik Informatika di Universitas Pasundan.  Saya sedang belajar desain dan m embuat website.
           Saya senang mencoba hal baru dan membuat ide menjadi nyata.
         </p>
 
-        <a>Lihat proyek saya</a>
+        <a class="tombol" href="#proyek">Lihat proyek saya</a>
       </div>
 
-    <!-- Ganti foto-saya.jpg dengan nama file fotomu -->
+    <!-- Foto Profil -->
       <img
         class="foto-profil"
         src="foto-saya.jpg"
-        alt="Foto profil Nama Kamu"
+        alt="Foto profil Adelin Aprilia J.P"
       >
+      </div>
     </section>
 
      <!-- Tentang saya -->
-    <section>
-      <div>
+    <section id="about">
+      <div class="container">
         <h2>Tentang Saya</h2>
 
-        <p>
+        <p class="deskripsi">
           Saya adalah mahasiswa Teknik Informatika di Universitas Pasundan.  
-          Saya sedang belajar desain dan membuat website.
-          Saya senang mencoba hal baru dan membuat ide menjadi nyata.
+          Saya sedang belajar teknologi, desain dan membuat website.
+          Saya senang mencoba hal baru dan membuat ide menjadi nyata dan portofolio 
+          ini berisi tentang beberapa proyek yang pernah saya buat.
         </p>
       </div>
     </section>
 
     <!-- Proyek -->
-    <section>
-      <div>
+    <section id="projects">
+      <div class="container">
         <h2>Proyek Saya</h2>
 
-        <div>
-          <article>
-            <h3>Website Kedai Kopi</h3>
-            <p>Contoh halaman website untuk kedai kopi.</p>
-          </article>
+        <div class="daftar-proyek">
 
-          <article>
+        <div class="proyek">
+            <h3>Website</h3>
+            <p>Contoh halaman website untuk mengetahui website yang pernah saya buat.</p>
+        </div>
+
+        <div class="proyek">
             <h3>Galeri Foto</h3>
             <p>Kumpulan foto dari kegiatan dan hobi saya.</p>
-          </article>
+        </div>
+
         </div>
       </div>
     </section>
 
      <!-- Kontak -->
-    <section>
-      <div>
-        <h2>Kontak</h2>
+    <section id="contact">
+      <div class="container">
+        <h2>Hubungi Saya</h2>
 
-        <p>
-          Email saya:
-          <a href="mailto:adelinapriliajp14@gmail.com">adelinapriliajp14@gmail.com</a>
+        <p class="deskripsi">
+          Silahkan isi form berikut untuk mgirim pesan.
         </p>
+
+        <form
+        action="mailto:adelinapriliajp14@gmail.com"
+        method="post"
+        enctype="text/plain"
+        >
+
+        <!-- Input Nama -->
+         <label for="nama">Nama</label>
+
+         <input
+          type="text"
+          id="email"
+          name="Email"
+          placeholder="Masukkan email"
+          required
+        >
+
+        <!-- Input Pesan -->
+        <label for="pesan">Pesan</label>
+
+        <textarea
+          id="pesan"
+          name="Pesan"
+          rows="5"
+          placeholder="Tuliskan pesan anda di sini"
+          required>
+        </textarea>
+
+        <button type="submit">Kirim Pesan</button>
+        </form>
       </div>
     </section>
-  </main>
+
 
 
   <!-- Bagian bawah halaman -->
