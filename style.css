@@ -1,0 +1,255 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101114;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Mengatur lebar isi*/
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Navigasi */
+header {
+    position: sticky;
+    top: 0;
+    background-color: #101114;
+    border-bottom: 1px solid #333;
+}
+
+/* Mengatur posisi logo dan menu*/
+ .menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+ }
+
+ /*logo*/
+ .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+ }
+ 
+ .logo span {
+    color: #c8f169;
+ }
+
+ /* link navigasi */
+    nav a {
+        color: #cccccc;
+        text-decoration: none;
+        margin-left: 15px;
+    }
+
+    nav a:hover {
+        color: #c8f169;
+    }
+
+/* bagian perkenalan */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 0;    
+}
+
+.hero text {
+    max-width: 600px;
+}
+
+/* Warna sapaan */
+.sapaan {
+  color: #c8f169;
+}
+
+/* Judul utama */
+h1 {
+  font-size: 52px;
+  line-height: 1.1;
+}
+
+/* Judul setiap bagian */
+h2 {
+  font-size: 32px;
+}
+
+/* Warna deskripsi */
+.deskripsi {
+  color: #bbbbbb;
+  font-size: 18px;
+}
+
+/* Foto profil */
+.foto-profil {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Tombol */
+.tombol {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 18px;
+  background-color: #c8f169;
+  color: #101114;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Jarak setiap section */
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid #333;
+  scroll-margin-top: 100px;
+}
+
+/* Daftar proyek ke bawah */
+.daftar-proyek {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Kotak proyek */
+.proyek {
+  padding: 20px;
+  background-color: #191a20;
+  border: 1px solid #333;
+  border-radius: 12px;
+  display: block;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.proyek:hover {
+  background-color: #2a2c33;
+}
+
+.proyek p {
+  color: #bbbbbb;
+}
+
+/* Bayangan saat kursor diarahkan */
+.proyek:hover {
+  box-shadow: 0 0 20px rgba(200, 241, 105, 0.5);
+  transform: translateY(-5px);
+  border-color: #c8f169;
+}
+
+/* Efek saat diklik */
+.proyek:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 10px rgba(200, 241, 105, 0.7);
+}
+
+/* Form kontak */
+form {
+  max-width: 600px;
+  margin-top: 25px;
+}
+
+/* Tulisan nama, email, dan pesan */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+/* Kotak input */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: #191a20;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Mengatur kotak pesan */
+textarea {
+  resize: vertical;
+}
+
+/* Tombol kirim */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #c8f169;
+  color: #101114;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover,
+.tombol:hover {
+  background-color: #b4df55;
+}
+
+/* Bagian bawah halaman */
+footer {
+  padding: 20px 0;
+  color: #bbbbbb;
+}
+
+/* Tampilan untuk HP */
+@media (max-width: 650px) {
+
+  .menu {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  nav a {
+    margin: 0 5px;
+    font-size: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    min-height: auto;
+  }
+
+  .foto-profil {
+    width: 220px;
+    height: 220px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  section {
+    scroll-margin-top: 120px;
+  }
+
+}

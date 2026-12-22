@@ -14,14 +14,14 @@
   <!-- Menu navigasi -->
   <header>
     <div class="container menu">
-    <a class="logo" href="#home">Adelin Aprilia J.P<span>.</span></a>
+      <a class="logo" href="#home">Adelin Aprilia J.P<span>.</span></a>
 
-    <nav>
-      <a href="#home">home</a> 
-      <a href="#tentang">Tentang</a>
-      <a href="#proyek">Proyek</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
+     <nav>
+  <a href="#home">Home</a>
+  <a href="#about">Tentang</a>
+  <a href="#projects">Proyek</a>
+  <a href="#contact">Kontak</a>
+</nav>
     </div>
   </header>
 
@@ -40,7 +40,7 @@
           Saya senang mencoba hal baru dan membuat ide menjadi nyata.
         </p>
 
-        <a class="tombol" href="#proyek">Lihat proyek saya</a>
+        <a class="tombol" href="#projects">Lihat proyek saya</a>
       </div>
 
     <!-- Foto Profil -->
@@ -59,7 +59,7 @@
 
         <p class="deskripsi">
           Saya adalah mahasiswa Teknik Informatika di Universitas Pasundan.  
-          Saya sedang belajar teknologi, desain dan membuat website.
+          Saya sedang belajar teknologi, desain dan pembuatan website.
           Saya senang mencoba hal baru dan membuat ide menjadi nyata dan portofolio 
           ini berisi tentang beberapa proyek yang pernah saya buat.
         </p>
@@ -68,24 +68,24 @@
 
     <!-- Proyek -->
     <section id="projects">
-      <div class="container">
-        <h2>Proyek Saya</h2>
+  <div class="container">
+    <h2>Proyek Saya</h2>
 
-        <div class="daftar-proyek">
+    <div class="daftar-proyek">
 
-        <div class="proyek">
-            <h3>Website</h3>
-            <p>Contoh halaman website untuk mengetahui website yang pernah saya buat.</p>
-        </div>
+      <a class="proyek" href="website.html">
+        <h3>Website</h3>
+        <p>Website yang pernah saya buat.</p>
+      </a>
 
-        <div class="proyek">
-            <h3>Galeri Foto</h3>
-            <p>Kumpulan foto dari kegiatan dan hobi saya.</p>
-        </div>
+      <a class="proyek" href="galeri.html">
+        <h3>Galeri Foto</h3>
+        <p>Kumpulan foto dari kegiatan dan hobi saya.</p>
+      </a>
 
-        </div>
-      </div>
-    </section>
+    </div>
+  </div>
+</section>
 
      <!-- Kontak -->
     <section id="contact">
@@ -96,39 +96,38 @@
           Silahkan isi form berikut untuk mgirim pesan.
         </p>
 
-        <form
+       <form
         action="mailto:adelinapriliajp14@gmail.com"
         method="post"
         enctype="text/plain"
-        >
-
-        <!-- Input Nama -->
-         <label for="nama">Nama</label>
-
-         <input
-          type="text"
-          id="email"
-          name="Email"
-          placeholder="Masukkan email"
-          required
-        >
-
-        <!-- Input Pesan -->
-        <label for="pesan">Pesan</label>
-
-        <textarea
-          id="pesan"
-          name="Pesan"
-          rows="5"
-          placeholder="Tuliskan pesan anda di sini"
-          required>
-        </textarea>
-
-        <button type="submit">Kirim Pesan</button>
-        </form>
-      </div>
-    </section>
-
+      >
+      
+      <label for="nama">Nama</label>
+      <input
+        type="text"
+        id="nama"
+        name="Nama"
+        placeholder="Masukkan nama"
+        required
+      >
+      
+      <label for="email">Email</label>
+      <input  
+      type="email"
+      id="email"
+      name="Email"
+      placeholder="Masukkan email"
+      required
+    >
+    
+    <label for="pesan">Pesan</label>
+    <textarea
+      id="pesan"
+      name="Pesan"
+      rows="5"
+      placeholder="Tuliskan pesan Anda di sini"
+      required
+    ></textarea>
 
 
   <!-- Bagian bawah halaman -->
@@ -137,7 +136,6 @@
       <p>© 2026 Adelin Aprilia J.P</p>
     </div>
   </footer>
+
 </body>
 </html>
-  </main>
-</body>
