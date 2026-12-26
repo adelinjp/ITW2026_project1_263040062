@@ -18,8 +18,9 @@
 
      <nav>
   <a href="#home">Home</a>
-  <a href="#about">Tentang</a>
-  <a href="#projects">Proyek</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skill</a>
+  <a href="#projects">Project</a>
   <a href="#contact">Kontak</a>
 </nav>
     </div>
@@ -33,10 +34,10 @@
         <div class="hero-text">
         <p class="sapaan">Halo, saya Adelin Aprilia J.P</p>
 
-        <h1>Saya membuat hal digital yang berguna.</h1>
+        <h1>Potongan Proses</h1>
 
         <p class="deskripsi">
-          Saya adalah Mahasiswa Teknik Informatika di Universitas Pasundan.  Saya sedang belajar desain dan m embuat website.
+          Saya adalah Mahasiswa Teknik Informatika di Universitas Pasundan.  Saya sedang belajar desain dan pembuatan website.
           Saya senang mencoba hal baru dan membuat ide menjadi nyata.
         </p>
 
@@ -46,7 +47,7 @@
     <!-- Foto Profil -->
       <img
         class="foto-profil"
-        src="foto-saya.jpg"
+        src="img/hero.webp"
         alt="Foto profil Adelin Aprilia J.P"
       >
       </div>
@@ -66,25 +67,55 @@
       </div>
     </section>
 
+    <!-- Skill -->
+     <section id="skills">
+  <div class="container">
+    <h2>Skill Saya</h2>
+
+    <div class="daftar-skill">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+    </div>
+  </div>
+</section>
+
     <!-- Proyek -->
     <section id="projects">
   <div class="container">
     <h2>Proyek Saya</h2>
 
-    <div class="daftar-proyek">
+<div class="daftar-proyek">
 
-      <a class="proyek" href="website.html">
-        <h3>Website</h3>
-        <p>Website yang pernah saya buat.</p>
-      </a>
+  <details class="proyek">
+    <summary>
+      <h3>Website</h3>
+      <p>Klik untuk melihat isi proyek.</p>
+    </summary>
 
-      <a class="proyek" href="galeri.html">
-        <h3>Galeri Foto</h3>
-        <p>Kumpulan foto dari kegiatan dan hobi saya.</p>
-      </a>
-
+    <div class="isi-proyek">
+      <p>
+        Website ini saya buat untuk latihan HTML dan CSS.
+        Di sini saya belajar membuat halaman dan mengatur tampilannya.
+      </p>
     </div>
-  </div>
+  </details>
+
+  <details class="proyek">
+    <summary>
+      <h3>Galeri Foto</h3>
+      <p>Klik untuk melihat isi proyek.</p>
+    </summary>
+
+    <div class="isi-proyek">
+      <p>
+        Galeri ini berisi foto dari kegiatan dan hobi saya.
+      </p>
+    </div>
+  </details>
+
+</div>
+
+</div>
 </section>
 
      <!-- Kontak -->
@@ -93,41 +124,43 @@
         <h2>Hubungi Saya</h2>
 
         <p class="deskripsi">
-          Silahkan isi form berikut untuk mgirim pesan.
+          Silahkan isi form berikut untuk mengirim pesan.
         </p>
 
        <form
-        action="mailto:adelinapriliajp14@gmail.com"
-        method="post"
-        enctype="text/plain"
-      >
-      
-      <label for="nama">Nama</label>
-      <input
-        type="text"
-        id="nama"
-        name="Nama"
-        placeholder="Masukkan nama"
-        required
-      >
-      
-      <label for="email">Email</label>
-      <input  
-      type="email"
-      id="email"
-      name="Email"
-      placeholder="Masukkan email"
-      required
-    >
-    
-    <label for="pesan">Pesan</label>
-    <textarea
-      id="pesan"
-      name="Pesan"
-      rows="5"
-      placeholder="Tuliskan pesan Anda di sini"
-      required
-    ></textarea>
+  action="mailto:adelinapriliajp14@gmail.com"
+  method="post"
+  enctype="text/plain"
+>
+  <label for="nama">Nama</label>
+  <input
+    type="text"
+    id="nama"
+    name="Nama"
+    placeholder="Masukkan nama"
+    required
+  >
+
+  <label for="email">Email</label>
+  <input
+    type="email"
+    id="email"
+    name="Email"
+    placeholder="Masukkan email"
+    required
+  >
+
+  <label for="pesan">Pesan</label>
+  <textarea
+    id="pesan"
+    name="Pesan"
+    rows="5"
+    placeholder="Tuliskan pesan Anda di sini"
+    required
+  ></textarea>
+
+  <button type="submit">Kirim Pesan</button>
+</form>
 
 
   <!-- Bagian bawah halaman -->
