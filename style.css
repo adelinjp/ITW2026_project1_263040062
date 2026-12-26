@@ -23,12 +23,12 @@ body {
 
 /* Navigasi */
 header {
-    position: sticky;
-    top: 0;
-    background-color: #101114;
-    border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #101114;
+  border-bottom: 1px solid #333;
 }
-
 /* Mengatur posisi logo dan menu*/
  .menu {
     display: flex;
@@ -164,6 +164,16 @@ section {
 .proyek:active {
   transform: scale(0.98);
   box-shadow: 0 0 10px rgba(200, 241, 105, 0.7);
+}
+
+/*instagram*/
+#contact a {
+  color: #c8f169;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
 }
 
 /* Form kontak */
@@ -368,9 +378,12 @@ footer {
 }
 
 .galeri-tentang {
+  display: block;
+  position: relative;
+  z-index: 1;
   width: 100%;
-  max-width: 550px;
-  margin-left: 0;
+  max-width: 800px;
+  margin-top: 25px;
 }
 
 /* Area foto di dalam album */
